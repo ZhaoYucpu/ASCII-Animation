@@ -7,9 +7,12 @@
 /videos/
 /frames/
 /ascii/
+/ascii_hd/
 *.mp4
 *.avi
 *.mkv
+*.wav
+colors.rgb
 
 # Python
 __pycache__/
