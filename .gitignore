@@ -1,0 +1,36 @@
+# 本地 Git 工作树
+/ascli/
+/frames-2/
+/videos-2/
+
+# 视频素材及生成文件
+/videos/
+/frames/
+/ascii/
+*.mp4
+*.avi
+*.mkv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node.js
+node_modules/
+
+# C/C++ 编译产物
+build/
+*.exe
+*.obj
+*.o
+*.pdb
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# 本地配置
+.env
