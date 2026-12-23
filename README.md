@@ -87,6 +87,19 @@ gcc player.c -o player.exe -lwinmm
 
 它会检查字符画帧的尺寸；如果使用实验性的高分辨率模式，还会检查 `colors.rgb` 是否与帧数匹配。当前检查逻辑不会报告中间缺失的帧编号。
 
+## 自动化测试
+
+在项目根目录运行：
+
+```powershell
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+```
+
+测试在临时目录生成图片和字符帧，不需要 FFmpeg 或本地视频。Windows 下需要将 MinGW GCC 加入 `Path`，测试会编译 `player.c` 并运行 `--check`。其他系统只运行转换测试。
+
+GitHub Actions 在推送和拉取请求时运行同一套 Windows 测试，也可以在 **Actions → ASCII Animation CI → Run workflow** 手动触发。终端显示、按键和音画同步仍需手动验证。
+
 ## 项目文件
 
 ```text
